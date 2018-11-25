@@ -4,7 +4,6 @@ This repository contain scripts to know the status of your NVIDIA Jetson without
 * [**jetson_release**][jetson_release] - The command show the status and all information about your [NVIDIA Jetson][NVIDIA Jetson]
 * [**jetson_performance**][jetson_performance] - This service load `jetson_clock.sh` has a linux service
 
-If you want install or uninstall **jetson_easy** without use [Biddibi Boddibi Boo](Biddibi-Boddibi-Boo) follo this instructions:
 # Installer
 If you want use only the installer go in `jetson_easy/jetson` folder and run `./install_jetson_easy.sh`. (Require **SUDO**)
 ```console
