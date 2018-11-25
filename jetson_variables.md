@@ -13,3 +13,7 @@ This script is located in `/usr/jetson_easy/jetson_variables`:
 * `JETSON_CUDNN` - cuDNN library version
 * `JETSON_TENSORRT` - TensorRT library version
 * `JETSON_VISIONWORKS` - Visionworks library version
+
+All variables are availables for all user:
+
+![Jetson ENV](images/jetson_env.png)
