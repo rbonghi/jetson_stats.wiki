@@ -8,7 +8,7 @@ This repository contain scripts to know the status of your NVIDIA Jetson without
 If you want use only the installer go in `jetson_easy/jetson` folder and run `./install_jetson_easy.sh`. (Require **SUDO**)
 ```console
 nvidia@tegra-ubuntu:~$ cd ~/jetson_stats
-nvidia@tegra-ubuntu:~/jetson_stats$ ./install_jetson_easy.sh
+nvidia@tegra-ubuntu:~/jetson_stats$ ./install_jetson_stats.sh
 ```
 This script install in order:
 1. Copy this repository in `/etc/jetson_easy`
@@ -19,10 +19,10 @@ This script install in order:
 6. Start the service `jetson_performance`
 
 # Uninstaller
-To uninstall the `jetson_stats` run `./uninstall_jetson_easy.sh`. (Require **SUDO**)
+To uninstall the `jetson_stats` run `./install_jetson_easy.sh -uninstall`. (Require **SUDO**)
 ```console
 nvidia@tegra-ubuntu:~$ cd ~/jetson_stats
-nvidia@tegra-ubuntu:~/jetson_stats$ ./uninstall_jetson_easy.sh
+nvidia@tegra-ubuntu:~/jetson_stats$ ./install_jetson_easy.sh -uninstall
 ```
 This script uninstall in order:
 1. If run stop the service `jetson_performance`
