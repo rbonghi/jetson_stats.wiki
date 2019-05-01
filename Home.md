@@ -20,10 +20,10 @@ This script install in order:
 6. Start the service `jetson_performance`
 
 # Uninstaller
-To uninstall the `jetson_stats` run `./install_jetson_easy.sh -uninstall`. (Require **SUDO**)
+To uninstall the `jetson_stats` run `./install_jetson_stats.sh -uninstall`. (Require **SUDO**)
 ```console
 nvidia@tegra-ubuntu:~$ cd ~/jetson_stats
-nvidia@tegra-ubuntu:~/jetson_stats$ ./install_jetson_easy.sh -uninstall
+nvidia@tegra-ubuntu:~/jetson_stats$ ./install_jetson_stats.sh -uninstall
 ```
 This script uninstall in order:
 1. If run stop the service `jetson_performance`
