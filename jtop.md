@@ -1,10 +1,10 @@
 # Start
 The jtop start with this command:
-```bash
+```console
 nvidia@tegra-ubuntu:~$ sudo jtop
 ```
 other information are available with after run the help:
-```bash
+```console
 nvidia@tegra-ubuntu:~$ sudo jtop --help
 usage: jtop.py [-h] [-r REFRESH] [--server] [-p PORT] [--page PAGE]
 
@@ -21,4 +21,4 @@ optional arguments:
 When you run jtop you will see this page
 ![jtop](images/jtop.png)
 ## GPU status
-![jtop](images/jtop_gui.png)
+![jtop](images/jtop_gpu.png)
