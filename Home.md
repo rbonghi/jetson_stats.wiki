@@ -23,7 +23,7 @@ sudo -H pip install --no-cache-dir jetson-stats
 # Uninstaller
 To uninstall the `jetson_stats` run. (Require **SUDO**)
 ```elm
-sudo -H pip uninstall--no-cache-dir jetson-stats
+sudo -H pip uninstall jetson-stats
 ```
 
 [jtop]: https://github.com/rbonghi/jetson_stats/wiki/jtop
