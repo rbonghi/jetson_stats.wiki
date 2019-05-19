@@ -5,33 +5,26 @@ This repository contain scripts to know the status of your NVIDIA Jetson without
 * [**jetson_release**][jetson_release] - The command show the status and all information about your [NVIDIA Jetson][NVIDIA Jetson]
 * [**jetson_performance**][jetson_performance] - This service load `jetson_clock.sh` has a linux service
 
-# Installer
-If you want use only the installer go in `jetson_easy/jetson` folder and run `./install_jetson_easy.sh`. (Require **SUDO**)
-```console
-nvidia@tegra-ubuntu:~$ cd ~/jetson_stats
-nvidia@tegra-ubuntu:~/jetson_stats$ ./install_jetson_stats.sh
+# Install
+The installation is easy and don't require more commands
+```elm
+sudo -H pip install jetson-stats
 ```
-This script install in order:
-1. Copy this repository in `/etc/jetson_easy`
-2. Link the file `jetson_release.sh` in `/usr/local/bin/jetson_release.sh`
-3. Copy the file `jetson_performance.sh` in `/etc/init.d/jetson_performance`
-4. Link `jetson_clocks.sh` in `/etc/jetson_easy/jetson_clocks.sh`
-5. Add the service `jetson_performance` in **update-rc.d**
-6. Start the service `jetson_performance`
 
-# Uninstaller
-To uninstall the `jetson_stats` run `./install_jetson_stats.sh -uninstall`. (Require **SUDO**)
-```console
-nvidia@tegra-ubuntu:~$ cd ~/jetson_stats
-nvidia@tegra-ubuntu:~/jetson_stats$ ./install_jetson_stats.sh -uninstall
+# Update
+To update use
+```elm
+sudo -H pip install -U jetson-stats
 ```
-This script uninstall in order:
-1. If run stop the service `jetson_performance`
-2. Remove the service `jetson_performance` from **update-rc.d**
-3. Unlink `/etc/jetson_easy/jetson_clocks.sh`
-4. Remove `/etc/init.d/jetson_performance`
-5. Unlink `/usr/local/bin/jetson_release.sh`
-6. Remove the folder `/etc/jetson_easy`
+If the update doesn't work use
+```elm
+sudo -H pip install --no-cache-dir jetson-stats
+```
+# Uninstaller
+To uninstall the `jetson_stats` run. (Require **SUDO**)
+```elm
+sudo -H pip uninstall--no-cache-dir jetson-stats
+```
 
 [jtop]: https://github.com/rbonghi/jetson_stats/wiki/jtop
 [jetson_variables]: https://github.com/rbonghi/jetson_stats/wiki/jetson_variables
