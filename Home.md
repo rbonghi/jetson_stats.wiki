@@ -1,4 +1,8 @@
-This repository contain scripts to know the status of your NVIDIA Jetson without find the informations in your board. The main features are described in the next pages
+This repository contain scripts to know the status of your NVIDIA Jetson without find the informations in your board.
+
+![jtop](images/jtop.gif)
+
+The main features are:
 * [**jtop**][jtop] - A Dynamic interface where is showed the status of your [NVIDIA Jetson][NVIDIA Jetson]. CPU, RAM, GPU status and frequency and other...
 * [**jetson-docker**][jetson_docker] - the docker bridge for nvidia jetson board 
 * [**jetson_variables**][jetson_variables] - This script generate the easy environment variables to know which is your Hardware version of the Jetson and which Jetpack you have already installed
@@ -6,7 +10,7 @@ This repository contain scripts to know the status of your NVIDIA Jetson without
 * [**jetson_performance**][jetson_performance] - This service load `jetson_clock.sh` has a linux service
 
 # Install
-The installation is easy and don't require more commands
+The installation is easy and don't require more commands (Require **SUDO**)
 ```elm
 sudo -H pip install jetson-stats
 ```
