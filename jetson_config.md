@@ -19,7 +19,7 @@ This page help to self check this package and automatically fix broken parts, th
 * **jetson_performance** - Status jetson clock service
 * **jetson_stats_up** - Jetson-stats startup service
 
-![jtop](images/jetson_config/2-health.png)
+![jtop](images/jetson_config/1-health.png)
 
 # Desktop
 
