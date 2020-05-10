@@ -4,6 +4,10 @@ JTOP is a complete controller of all systems in your NVIDIA Jetson
 * Fan
 * Status board (i.g. Model version, Jetpack, … )
 
+```python
+from jtop import jtop
+```
+
 You can initialize the jtop node like a file i.g.
 
 ```python
