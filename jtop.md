@@ -1,22 +1,28 @@
 # Start
-You can run the jtop with (Suggested to run with **sudo**)
-```elm
-sudo jtop
-```
-Other options are availables with `-h` option:
+You can run the jtop simple using a simple command `jtop`
+
+YES! Sudo is **not** more required!
 ```console
-nvidia@jetson-nano:~/$ sudo jtop -h
-usage: jtop [-h] [-r REFRESH] [--debug] [--page PAGE] [--restore] [-v]
+nvidia@jetson-xavier-nx:~/$ jtop
+```
+
+Other options are available with `-h` option:
+```console
+nvidia@jetson-xavier-nx:~/$ jtop -h
+usage: jtop [-h] [--no-warnings] [--restore] [--loop] [-r REFRESH] [-p PAGE]
+            [-v]
 
 jtop is system monitoring utility and runs on terminal
 
 optional arguments:
-  -h, --help     show this help message and exit
-  -r REFRESH     refresh interval
-  --debug        Run with debug logger
-  --page PAGE    Open fix page
-  --restore      Reset Jetson configuration
-  -v, --version  show program's version number and exit
+  -h, --help            show this help message and exit
+  --no-warnings         Do not show warnings (default: False)
+  --restore             Reset Jetson configuration (default: False)
+  --loop                Automatically switch page every 5s (default: False)
+  -r REFRESH, --refresh REFRESH
+                        refresh interval (default: 500)
+  -p PAGE, --page PAGE  Open fix page (default: 1)
+  -v, --version         show program's version number and exit
 ```
 
 # Pages
@@ -24,9 +30,10 @@ optional arguments:
 **jtop** have four different pages to control your NVIDIA Jetson:
 1. **ALL** Are collected all information about your board: CPUs status, Memory, *GPU*, disk, fan and all status about jetson_clocks, NVPmodel and other
 2. **GPU** A real time GPU history about your NVIDIA Jetson
-2. **MEM** A real time Memory chart and swap monitor
-3. **CTRL** Enable/Disable **jetson_clocks**, **nvpmodel** or **fan** directly from here
-4. **INFO** All information about libraries, CUDA, Serial Number, interfaces, ...
+3. **CPU** A real time CPU plot of NVIDIA Jetson
+4. **MEM** A real time Memory chart and swap monitor
+5. **CTRL** Enable/Disable **jetson_clocks**, **nvpmodel** or **fan** directly from here
+6. **INFO** All information about libraries, CUDA, Serial Number, interfaces, ...
 
 # Controls
 
