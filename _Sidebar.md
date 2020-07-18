@@ -10,7 +10,6 @@ Scripts:
 Library:
 * [example](library)
 
-Services:
-* [jetson_stats_up](jetson_stats_up)
-* [jetson_performance](jetson_performance)
+Service:
+* [jetson_stats.service](jetson_stats_service)
 
