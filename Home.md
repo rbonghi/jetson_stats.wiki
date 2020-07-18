@@ -37,7 +37,6 @@ sudo -H pip uninstall -y jetson-stats
 [jetson_variables]: https://github.com/rbonghi/jetson_stats/wiki/jetson_variables
 [jetson_release]: https://github.com/rbonghi/jetson_stats/wiki/jetson_release
 [jetson_docker]: https://github.com/rbonghi/jetson_stats/wiki/jetson_docker
-[jetson_stats_up]: https://github.com/rbonghi/jetson_stats/wiki/jetson_stats_up
-[jetson_performance]: https://github.com/rbonghi/jetson_stats/wiki/jetson_performance
+[jetson_stats_service]: https://github.com/rbonghi/jetson_stats/wiki/jetson_stats_service
 [NVIDIA]: https://www.nvidia.com/
 [NVIDIA Jetson]: http://www.nvidia.com/object/embedded-systems-dev-kits-modules.html
