@@ -9,7 +9,6 @@ scripts:
 * [**jetson_config**][jetson_config] - the docker bridge for nvidia jetson board
 * [**jetson_release**][jetson_release] - Show NVIDIA Jetpack, board details and information about your [NVIDIA Jetson][NVIDIA Jetson]
 * [**jetson_swap**][jetson_swap] - Enable/Disble and show the swap status on your board
-* **DEPRECATED** [**jetson_docker**][jetson_docker] - Wrapper to run a docker container on your board
 
 Service:
 * [**jetson_stats.service**][jetson_stats_service] - jetson_stats service
@@ -30,6 +29,9 @@ To uninstall the `jetson_stats` run. (Require **SUDO**)
 jetson_config --uninstall
 sudo -H pip uninstall -y jetson-stats
 ```
+
+# Old scripts
+[**jetson_docker**][jetson_docker] - Wrapper to run a docker container on your board
 
 [jtop]: https://github.com/rbonghi/jetson_stats/wiki/jtop
 [jetson_config]: https://github.com/rbonghi/jetson_stats/wiki/jetson_config
