@@ -11,12 +11,11 @@ scripts:
 * [**jetson_swap**][jetson_swap] - Enable/Disble and show the swap status on your board
 * **DEPRECATED** [**jetson_docker**][jetson_docker] - Wrapper to run a docker container on your board
 
-Services:
-* [**jetson_stats_up**][jetson_stats_up] - Fan manually control (if enabled)
-* [**jetson_performance**][jetson_performance] - This service control `jetson_clocks` like a service
+Service:
+* [**jetson_stats.service**][jetson_stats_service] - jetson_stats service
 
 ENVs:
-* [**jetson_variables**][jetson_variables] - This script generate the easy environment variables to know which is your Hardware version of the Jetson and which Jetpack you have already installed
+* [**jetson variables**][jetson_variables] - This script generate the easy environment variables to know which is your Hardware version of the Jetson and which Jetpack you have already installed
 
 # Install/Update
 The installation is easy and don't require more commands (Require **SUDO**)
