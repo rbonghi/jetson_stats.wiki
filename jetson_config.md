@@ -28,19 +28,13 @@ This menu enable and disable the Desktop on your jetson.
 
 ![jtop](images/jetson_config/2-desktop.png)
 
-# jetson_clocks
-
-Same feature in jtop!
-
-![jtop](images/jetson_config/3-jetson_clocks.png)
-
 # Wi-Fi
 
 If suddenly the wifi is extremely slow a solution to fix the Mbs rate.
 A option is enable on your wifi configuration adding:
 `"options iwlwifi 11n_disable=8"` in **/etc/modprobe.d/iwlwifi.conf**
 
-![jtop](images/jetson_config/4-wifi.png)
+![jtop](images/jetson_config/3-wifi.png)
 
 Reference:
 * https://github.com/rbonghi/jetson_stats/issues/1#issuecomment-437585912
