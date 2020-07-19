@@ -1,6 +1,6 @@
 Check _jetson-stats_ **health**, enable/disable **desktop**, enable/disable **jetson_clocks**, improve the performance of your **wifi** are available only in one click using **jetson_config**
 
-![jtop](images/jetson_config/0-main.png)
+![jtop](images/jetson_config.png)
 
 jetson_config have different pages
 * **health** - Check the status of jetson-stats
