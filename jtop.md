@@ -70,9 +70,15 @@ Are collected all information about your board:
 
 ## **GPU**
 
-A real time GPU history about your NVIDIA Jetson. From this page you can monitor the status of your board in the last 10seconds
+A real time GPU history about your NVIDIA Jetson. From this page you can monitor the status of your board in the last 10 seconds
 
 ![jtop](images/jtop_gpu.png)
+
+## **CPU**
+
+A real time CPU plot of NVIDIA Jetson
+
+![jtop](images/jtop_cpu.png)
 
 ## **MEM**
 
