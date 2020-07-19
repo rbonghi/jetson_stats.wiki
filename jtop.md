@@ -55,7 +55,7 @@ More details are written below
 
 ## **ALL**
 
-![jtop](images/jtop_xavier.png)
+![jtop](images/jtop.png)
 
 Are collected all information about your board:
 * CPUs status
@@ -67,8 +67,6 @@ Are collected all information about your board:
 * NVPmodel (if present in your board)
 * Voltages
 * Power
-
-![jtop](images/jtop_nano.png)
 
 ## **GPU**
 
