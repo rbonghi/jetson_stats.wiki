@@ -11,11 +11,11 @@ from jtop import jtop
 You can initialize the jtop node like a file i.g.
 
 ```python
-    with jtop() as jetson:
-        # jetson.ok() will provide the proper update frequency
-        while jetson.ok():
-            # Read tegra stats
-            print(jetson.stats)
+with jtop() as jetson:
+    # jetson.ok() will provide the proper update frequency
+    while jetson.ok():
+        # Read tegra stats
+        print(jetson.stats)
 ```
 Or manually start up with the basic function open/close
 
