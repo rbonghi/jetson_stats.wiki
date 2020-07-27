@@ -11,5 +11,5 @@ Library:
 * [example](library)
 
 Service:
-* [jetson_stats.service](jetson_stats_service)
+* [jetson_stats.service](jetson_stats.service)
 
