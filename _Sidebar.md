@@ -14,3 +14,4 @@ Service:
 * [jetson_stats.service](jetson_stats.service)
 
 [Develop](Develop)
+* [Publish new release](Publish-new-release)
