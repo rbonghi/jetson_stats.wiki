@@ -27,3 +27,11 @@ sudo jtop service --force
 sudo systemctl enable jetson_stats.service
 sudo systemctl start jetson_stats.service
 ```
+
+# Testing on x86 machines
+
+**PLEASE REMEMBER TO INSTALL ONLY ON x86 MACHINES TO EMULATE A JETSON**
+
+```
+sudo ./tests/develop.sh
+```
