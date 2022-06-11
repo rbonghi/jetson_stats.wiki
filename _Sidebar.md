@@ -15,3 +15,4 @@ Service:
 
 [Develop](Develop)
 * [Publish new release](Publish-new-release)
+* [Test and verify code](Test-and-verify-code)
