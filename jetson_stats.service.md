@@ -23,15 +23,3 @@ The jetson_stats.service use a socket file to communicate to all jtop clients. Y
 ```
 
 This socket is protected by access mode: **660** equivalent to `srw-rw----` and by the group. Only other users in `jetson_stats` have access to this socket
-
-## Enable
-
-If you want manually enable/disable at startup, the service write
-
-```console
-sudo systemctl disable jetson_stats.service
-```
-or to enable
-```console
-sudo systemctl enable jetson_stats.service
-```
