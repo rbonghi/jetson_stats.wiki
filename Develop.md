@@ -18,7 +18,7 @@ sudo systemctl disable jetson_stats.service
 Manually start the server
 
 ```
-sudo jtop service --force
+sudo jtop JTOP_SERVICE=True service --force
 ```
 
 # Enable default capabilities
