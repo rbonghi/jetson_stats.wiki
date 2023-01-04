@@ -1,24 +1,32 @@
-# Use Docker
+jetson_stats have a script to run all test like a GitHub action on your desktop without installing anything.
 
-Docker test with python 3.8
+This script work with docker and you can quickly run
 
-## Build and docker
-
-```
-docker build -t rbonghi/jetson-stats:test -f tests/Dockerfile.tox .
+```console
+bash tests/local_test.sh
 ```
 
-```
-docker run --rm rbonghi/jetson-stats:test
+There are different options:
+
+```console
+> bash tests/local_test.sh --help
+Jetson_stats tox local test. USE ONLY IN A TEST DESKTOP MACHINE!
+Usage:
+tests/local_test.sh [options]
+options,
+   -h|--help             | This help
+   --debug [PYHTON]      | Debug a specific python version, example PYTHON=3.9
+  -py|--python [PYHTON]  | Set a specific python version, example PYTHON=3.9
+  --only-run             | Run tox without build the docker image
 ```
 
 ## Live docker with tox
 
 ```
-docker run -v $HOME/jetson_stats:/jetson_stats -it --rm rbonghi/jetson-stats:test bash
+bash tests/local_test.sh --debug 3.9 
 ```
 
-Run tox
+Run tox or work live from the terminal
 ```
 sudo tox
 ```
