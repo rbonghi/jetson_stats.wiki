@@ -1,10 +1,15 @@
-jetson_stats have a script to run all test like a GitHub action on your desktop without installing anything.
+In jetson_stats, you can test the code with all python releases and the documentation like a GitHub action without installing anything.
 
-This script work with docker and you can quickly run
+This script works with docker, and you can quickly run it.
 
 ```console
 bash tests/local_test.sh
 ```
+
+When you run this script will do:
+* Build all python images (2.7,3.6,3.7,3.8,3.9.3.10,3.11)
+* Run the image (run tox)
+* Build documentation image (Sphinx)
 
 There are different options:
 
@@ -17,6 +22,7 @@ options,
    -h|--help             | This help
    --debug [PYHTON]      | Debug a specific python version, example PYTHON=3.9
   -py|--python [PYHTON]  | Set a specific python version, example PYTHON=3.9
+  --doc-only             | Run and build ONLY the documentation
   --only-run             | Run tox without build the docker image
 ```
 
@@ -29,4 +35,12 @@ bash tests/local_test.sh --debug 3.9
 Run tox or work live from the terminal
 ```
 sudo tox
+```
+
+## Test documentation
+
+If you want to run **only** the documentation:
+
+```
+bash tests/local_test.sh --doc-only 
 ```
