@@ -19,7 +19,7 @@ ENVs:
 # Install/Update
 The installation is easy and don't require more commands (Require **SUDO**)
 ```elm
-sudo -H pip install -U jetson-stats
+sudo -H pip3 install -U jetson-stats
 ```
 If notice your package does not works well use [**jetson_config**][jetson_config]
 
