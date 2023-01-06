@@ -44,3 +44,13 @@ If you want to run **only** the documentation:
 ```
 bash tests/local_test.sh --doc-only 
 ```
+
+## Test GUI
+
+If you want to test or develop the GUI library
+
+You can run this command from your terminal `python3 -m jtop.tests_gui.x` where **x** is the name of the file, example
+```
+python3 -m jtop.tests_gui.gui_page 
+```
+**REMIND:** You need to install jetson_stats in developer mode
