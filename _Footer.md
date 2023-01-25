@@ -1,1 +1,0 @@
-Developer and maintainer [**Raffaello Bonghi**](http://rnext.it)
